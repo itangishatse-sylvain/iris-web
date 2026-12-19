@@ -15,7 +15,7 @@ model, scaler = load_bundle()
 FEATURES = ["sepal_length", "sepal_width", "petal_length", "petal_width"]
 
 st.title("🌸 Iris Flower Classifier")
-st.write("Enter the flower's measurements (in cm) to predict its species. Group 10 – KNN model.")
+st.write("Enter the flower's measurements (in cm) to predict its species. Group 10 – KNN model(26RP01234 & 26RP02169).")
 
 col1, col2 = st.columns(2)
 sepal_length = col1.number_input("Sepal length (cm)", 0.1, 10.0, 5.8, 0.1)
